@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this software separately from the research article."
+title: "Survey weights and cluster validation in machine learning prediction: Ghana DHS 2022 reproducibility package"
+type: software
+version: "1.0.0"
+authors:
+  - family-names: Boateng
+    given-names: Samuel Ofori
+license: MIT
